@@ -1,1 +1,1 @@
-GO to [Home](wiki)
+GO to [Home](home)
